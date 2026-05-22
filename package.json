@@ -1,0 +1,38 @@
+{
+  "name": "structura",
+  "version": "0.1.0",
+  "description": "AI-powered organizational structure analyzer — from 5-person startups to government departments",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.2"
+  },
+  "keywords": [
+    "org-chart",
+    "organizational-structure",
+    "ai",
+    "claude",
+    "governance",
+    "management",
+    "transparency",
+    "react",
+    "vite"
+  ],
+  "author": "Aryan Jangid <Aryan.jangid@istitutostatalepitagora.edu.it>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Gguruji1985/structura.git"
+  },
+  "homepage": "https://github.com/Gguruji1985/structura"
+}
